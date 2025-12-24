@@ -85,7 +85,7 @@ export default function ToursPage() {
   // 3. Шүүлтүүр эсвэл эрэмбэлэлт өөрчлөгдөх бүрт ажиллах useEffect
   useEffect(() => {
     // Эхлээд шүүлтүүрээ ажиллуулна
-    let result = allToursData.filter(tour => {
+    const result = allToursData.filter(tour => {
       return tour.price <= filters.maxPrice && tour.duration <= filters.maxDuration;
     });
 
